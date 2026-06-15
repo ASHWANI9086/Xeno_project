@@ -1,0 +1,736 @@
+﻿## main
+ M xeno-campaign-copilot-backend/crm-service/.env
+ M xeno-campaign-copilot-backend/crm-service/app/__pycache__/main.cpython-314.pyc
+ M xeno-campaign-copilot-backend/crm-service/app/api/ai.py
+ M xeno-campaign-copilot-backend/crm-service/app/api/analytics.py
+ M xeno-campaign-copilot-backend/crm-service/app/api/campaigns.py
+ M xeno-campaign-copilot-backend/crm-service/app/api/customers.py
+ M xeno-campaign-copilot-backend/crm-service/app/api/orders.py
+ M xeno-campaign-copilot-backend/crm-service/app/core/__pycache__/config.cpython-314.pyc
+ M xeno-campaign-copilot-backend/crm-service/app/core/config.py
+ M xeno-campaign-copilot-backend/crm-service/app/db/__pycache__/base.cpython-314.pyc
+ M xeno-campaign-copilot-backend/crm-service/app/main.py
+ M xeno-campaign-copilot-backend/crm-service/app/models/__pycache__/campaign.cpython-314.pyc
+ M xeno-campaign-copilot-backend/crm-service/app/models/campaign.py
+ M xeno-campaign-copilot-backend/crm-service/app/services/ai_service.py
+ M ../shared-expense-app/frontend/app.py
+?? ../../.anaconda/
+?? ../../.android/
+?? ../../.antigravity/
+?? ../../.bash_history
+?? ../../.bash_profile
+?? ../../.bun/
+?? ../../.cache/
+?? ../../.cagent/
+?? ../../.chocolatey/
+?? ../../.codeium/
+?? ../../.codex/
+?? ../../.conda/
+?? ../../.condarc
+?? ../../.config/
+?? ../../.continuum/
+?? ../../.copilot/
+?? ../../.cursorrules
+?? ../../.docker/
+?? ../../.emulator_console_auth_token
+?? ../../.gemini/
+?? ../../.gitconfig
+?? ../../.github/
+?? ../../.gitignore
+?? ../../.gradle/
+?? ../../.idlerc/
+?? ../../.ipynb_checkpoints/
+?? ../../.ipython/
+?? ../../.jupyter/
+?? ../../.keras/
+?? ../../.lesshst
+?? ../../.local/
+?? ../../.matplotlib/
+?? ../../.n8n/
+?? ../../.packettracer
+?? ../../.profile
+?? ../../.python_history
+?? ../../.skiko/
+?? ../../.ssh/
+?? ../../.streamlit/
+?? ../../.upsk/
+?? ../../.vscode-shared/
+?? ../../.vscode/
+?? ../../AGENTS.md
+?? ../../AndroidStudioProjects/
+?? ../../AppData/
+?? ../../Ashwani's_Resume2.docx
+?? ../../CLAUDE.md
+?? ../../Contacts/
+?? ../../Desktop/
+?? ../../Documents/
+?? "../01 Participation_split_109.pdf"
+?? "../01 Partificapated_split_77.pdf"
+?? ../08fa599b-af5f-484c-a077-df87816478fe.jpg
+?? ../0_Hi44DwHAAkm7Jh_q.gif
+?? "../1 Time & Work.pptx"
+?? "../1.Basic Introduction (1).ppt"
+?? ../1000098705.jpg
+?? ../1000098705.pdf
+?? ../1000099732.jpg
+?? ../1000099732.pdf
+?? ../1000099733.jpg
+?? ../1000099734.jpg
+?? ../1000099735.jpg
+?? ../1000099736.jpg
+?? ../1000174099.jpg
+?? "../1000174103 (1).jpg"
+?? ../1000174103.jpg
+?? "../12 TH MARKSHEET (1).pdf"
+?? "../12 TH MARKSHEET (2).pdf"
+?? "../12 TH MARKSHEET (3).pdf"
+?? "../12 TH MARKSHEET.jpg"
+?? "../12319687 -5.30.2024_10.27.05_AM (1).pdf"
+?? "../12319687 -5.30.2024_10.27.05_AM (2).pdf"
+?? "../12319687 -5.30.2024_10.27.05_AM LOAN LETTER (1).pdf"
+?? ../12319687_AshwaniKumar.pdf
+?? ../12319687_AshwaniKumar_page-0001.jpg
+?? ../12319687_R7KHWDGCertificate.pdf
+?? "../16 Time Speed Distance.pptx"
+?? ../1737726084024.jpg
+?? ../1757437575382.jpg
+?? ../1757437576913.jpg
+?? ../1757437577026.jpg
+?? ../1757437578362.jpg
+?? "../1759486624_creating_cohorts_of_songs_problem_statement (1).pdf"
+?? ../1759486624_creating_cohorts_of_songs_problem_statement.pdf
+?? ../1763894563130.jpg
+?? ../1763895469687.jpg
+?? ../1763895469687.pdf
+?? ../1769877592778.jpg
+?? ../1769877592795.jpg
+?? ../1775806423610.jpg
+?? ../1776327319123.jpg
+?? "../2 Chain rule.pptx"
+?? "../260105103810005_1_NIELSEN 2.xls"
+?? ../260506103529413_1_PHILIPS.xls
+?? "../3.Requirements gathering and Analysis_SRS _Functional and Non Functional Requirements.ppt"
+?? "../381 ppt UNIT 1.pptx"
+?? ../3e715dba9f9e10c8c734138749352830.pdf
+?? ../4619166_marksheetFile.jpeg
+?? ../4ede539d-8f63-44b6-b23d-07c1dafdb070.pdf
+?? ../50.gif
+?? ../6851e8a444ca6_OmniDimension_Problem_Statement.pdf
+?? ../79e1bfd9-b5d3-4a02-b9e3-8fde3f1f2631.pdf
+?? ../86ba8044-2603-4385-ac7f-b01ec4f96093.pdf
+?? "../A2012643656_29_2026_UL CA2 Problem Statements - TK.docx"
+?? ../ACID_DBMS.jpg
+?? "../AI Chatbot with RAG/"
+?? ../AI-DOCTOR/
+?? ../AI-Music-Recommendation-System-main.zip
+?? ../AI-Powered-Blood-Cell-Detection.pdf
+?? ../AI_Public_Health_Chatbot_Presentation.pdf
+?? "../ANALYTICAL SKILL.pdf"
+?? "../ARTIFICIAL INTELLIGENT patent skin Cancer detection_1 (2).pdf"
+?? "../Advance Generative Ai.pdf"
+?? "../After MTE.rar"
+?? "../Alignerr InfoSec Policy V1 Final (2) (1).pdf"
+?? "../Alignerr InfoSec Policy V1 Final (2) (2).pdf"
+?? "../Alignerr InfoSec Policy V1 Final (2).docx"
+?? "../Alignerr InfoSec Policy V1 Final (2).pdf"
+?? "../All practical CSE 307 (1).zip"
+?? "../All practical CSE 307.zip"
+?? ../Andrew_Aryan.zip
+?? ../Android.pdf
+?? ../AndroidPresentation.pdf
+?? "../Annexure II_Bank_Loan_Document (1).pdf"
+?? ../Annexure1Sample.docx
+?? "../Ashwani Kumar_Certificate.pdf"
+?? "../Ashwani summer report (1).pdf"
+?? "../Ashwani summer report.docx"
+?? "../Ashwani summer report.pdf"
+?? "../Ashwani summer report1.docx"
+?? "../Ashwani summer report1.pdf"
+?? "../Ashwani yadav/"
+?? "../Ashwani's Driver License.pdf"
+?? "../Ashwani's PAN Card.pdf"
+?? "../Ashwani's Resume MNC.pdf"
+?? "../Ashwani's Resume MNC_compressed.pdf"
+?? "../Ashwani's Resume_New.pdf"
+?? "../Ashwani's_Resume4 (1).docx"
+?? "../Ashwani's_Resume4 (2).pdf"
+?? ../Ashwani's_Resume_New.pdf
+?? "../Ashwani_Kumar_12319687 (1).zip"
+?? ../Ashwani_Kumar_12319687.zip
+?? "../Ashwani_Kumar_Resume (2).pdf"
+?? ../Ashwani_Kumar_Resume.pdf
+?? ../Ashwani_Kumar_Resumes.pdf
+?? ../AshwanisResumeNew.pdf
+?? "../Assignment 6.docx"
+?? ../Automata.pdf
+?? ../BFSD325375.pdf
+?? "../BOB CHEQUE.jpg"
+?? "../Banana Ripening Process.v2i.yolov11.zip"
+?? ../Banana-Ripeness-Detector/
+?? ../Border_Surveillance_patent.docx
+?? "../Build gen ai  No code tool.pdf"
+?? "../CA1 (1).zip"
+?? ../CA1.zip
+?? ../COMPLETE_WORKING_APP_DEMO.md
+?? "../CSE202 Viva Questions.pdf"
+?? "../CSE205 VIVA QUESTIONS.PDF"
+?? "../CSE322_Lecture 1 and 2.ppt"
+?? ../CV-OUTSTANDING.docx
+?? ../CV-OUTSTANDING.pdf
+?? "../CV-OUTSTANDING2 (1).docx"
+?? "../CV-OUTSTANDING2 (1).pdf"
+?? ../CV-OUTSTANDING2.docx
+?? ../CV-OUTSTANDING2.pdf
+?? ../CV.docx
+?? "../CV_202508082108392051_12319687 (2).pdf"
+?? ../CV_202508082108392051_12319687.pdf
+?? ../CV_202602041252099921_12319687.pdf
+?? "../CV_202603311759119046_12319687 (1).pdf"
+?? ../CV_202603311759119046_12319687.pdf
+?? "../CV_Format_forAI (1).docx"
+?? "../CV_Format_forAI (2).docx"
+?? ../CV_Format_forAI.docx
+?? ../CV_Format_forTeacher.pdf
+?? ../CVakshat.pdf
+?? "../Ca3 (1).pdf"
+?? ../Ca3.docx
+?? ../Ca3.pdf
+?? ../CareerServicesPolicy2027.pdf
+?? "../Certificate Dec 14 2024 9_11 PM-4.pdf"
+?? "../ChatGPT Image May 15, 2026, 10_54_36 PM.png"
+?? "../Complete_Account_Statement_12319687 (1).docx"
+?? "../Complete_Account_Statement_12319687 (1).pdf"
+?? ../Compose_Navigation_Advanced.pptx
+?? ../DAA.pdf
+?? "../DATA STRUCTURESHORT NOTES  (3)_241227_215654.pdf"
+?? ../DL_202601312218021966_12319687.pdf
+?? "../DOC-20250906-WA0044_ (5)"
+?? "../DRCODE -form filling.pdf"
+?? ../DRCODE.pdf
+?? "../DSA PEP CLASS/"
+?? "../DSA Syllabus.pdf"
+?? ../DT20268119189_Application_Form.pdf
+?? ../Data/
+?? ../Demand.pdf
+?? "../DemandLoanLetter (1).pdf"
+?? "../DemandLoanLetter (2).pdf"
+?? "../DemandLoanLetter (3).pdf"
+?? "../DemandLoanLetter (4).pdf"
+?? "../DemandLoanLetter (5).pdf"
+?? ../DemandLoanLetter.pdf
+?? "../Document .pdf"
+?? "../Dsa (1).pdf"
+?? "../Exam_Candidate Instructions.pdf"
+?? "../Expenses Export.csv"
+?? ../Final_Androidddddd.pptx
+?? "../First Bad Version - LeetCode.html"
+?? "../First Bad Version - LeetCode_files/"
+?? "../Form Photo.jpg"
+?? "../Form_Validation_PPT (1).pptx"
+?? ../Form_Validation_PPT.pptx
+?? "../General CV sample.docx"
+?? "../General CV sample.pdf"
+?? ../Genetic_Algorithm_MOO_Project_Report.docx
+?? "../Gmail prob.pdf"
+?? "../IMG-20230217-WA0005 - downloaded from my phone.jpg"
+?? "../IMG-20230217-WA0007 - downloaded from my phone.jpg"
+?? "../IMG-20230217-WA0008 - downloaded from my phone.jpg"
+?? "../IMG-20230217-WA0010 - downloaded from my phone.jpg"
+?? "../IMG-20230217-WA0011 - downloaded from my phone.jpg"
+?? "../IMG-20230217-WA0013 - downloaded from my phone.jpg"
+?? "../IMG-20230217-WA0014 - downloaded from my phone.jpg"
+?? "../IMG-20230217-WA0015 - downloaded from my phone.jpg"
+?? "../IMG-20230224-WA0024 - downloaded from my phone.jpg"
+?? "../IMG-20230224-WA0025 - downloaded from my phone.jpg"
+?? "../IMG-20230227-WA0000 - downloaded from my phone.jpg"
+?? "../IMG-20230307-WA0005 - downloaded from my phone.jpg"
+?? "../IMG-20230417-WA0001 - downloaded from my phone.jpg"
+?? "../IMG-20230428-WA0001 - downloaded from my phone.jpg"
+?? "../IMG-20230511-WA0014 - downloaded from my phone.jpg"
+?? "../IMG-20230603-WA0002 - downloaded from my phone.jpg"
+?? "../IMG-20230603-WA0003 - downloaded from my phone.jpg"
+?? "../IMG-20230806-WA0000 - downloaded from my phone.jpg"
+?? "../IMG-20230810-WA0016 - downloaded from my phone (1).jpg"
+?? "../IMG-20230810-WA0016 - downloaded from my phone (2).jpg"
+?? "../IMG-20230810-WA0016 - downloaded from my phone (3).jpg"
+?? "../IMG-20230810-WA0016 - downloaded from my phone.jpg"
+?? "../IMG-20230810-WA0017 - downloaded from my phone.jpg"
+?? "../IMG20230720085231 - downloaded from my phone.jpg"
+?? ../IMG20230903170100.jpg
+?? ../IMG20230903170159.jpg
+?? "../IMG20230903170309 (3).jpg"
+?? ../IMG20230903175351.jpg
+?? ../IMG_0278.HEIC
+?? ../IMG_0279.HEIC
+?? ../IMG_0280.HEIC
+?? ../IMG_0281.HEIC
+?? ../IMG_0282.HEIC
+?? ../IMG_0283.HEIC
+?? "../IMG_20201229_181749 - downloaded from my phone.jpg"
+?? "../IMG_20201231_183051 - downloaded from my phone.jpg"
+?? "../IMG_20220112_225155 - downloaded from my phone.jpg"
+?? "../IMG_20220116_164109 - downloaded from my phone.jpg"
+?? "../IMG_20220129_194600 - downloaded from my phone.jpg"
+?? "../IMG_20220131_010711 - downloaded from my phone.jpg"
+?? "../IMG_20220202_200254 - downloaded from my phone.jpg"
+?? "../IMG_20220204_165947 - downloaded from my phone.jpg"
+?? "../IMG_20220204_220252 - downloaded from my phone.jpg"
+?? "../IMG_20220206_184449 - downloaded from my phone.jpg"
+?? "../IMG_20230107_233113 - downloaded from my phone.jpg"
+?? "../IMG_20230531_023146 - downloaded from my phone.jpg"
+?? "../IMG_20230801_142948 - downloaded from my phone.jpg"
+?? "../IMG_20230803_091744 - downloaded from my phone.jpg"
+?? ../IMG_20231001_010932.jpg
+?? "../IMG_20231001_192357 (1).jpg"
+?? ../IMG_20231001_192357.jpg
+?? ../IMG_20231014_144650201.jpg
+?? ../IMG_20231014_150249727.jpg
+?? "../IMG_20231014_150433296 (1).jpg"
+?? ../IMG_20231014_150433296.jpg
+?? "../IMG_20231014_150437010 (1).jpg"
+?? ../IMG_20231106_161732.jpg
+?? "../IMG_20231106_161732_1_-removebg-preview (1).png"
+?? ../IMG_20231106_161732_1_-removebg-preview.png
+?? "../IMG_20241124_212117 (1).jpg"
+?? "../IMG_20241124_212117 (2).jpg"
+?? ../IMG_20241124_212117.jpg
+?? ../INFORMATICA.pptx
+?? ../ITLrNiOoVUz4lc4AgzH7rw==.htm
+?? "../Implicit_Intent_Android (1).pptx"
+?? "../Implicit_Intent_Android (2).pptx"
+?? ../Implicit_Intent_Android.pptx
+?? "../Intent_Jetpack_Compose (1).pptx"
+?? ../Intent_Jetpack_Compose.pptx
+?? "../Internship Assignment-1.pdf"
+?? ../JAVA.pdf
+?? ../Jetpack_Compose_Navigation.pptx
+?? "../Jetpack_Compose_Scaffold_Explanation (1).pptx"
+?? "../Jetpack_Compose_Scaffold_Explanation (2).pptx"
+?? ../Jetpack_Compose_Scaffold_Explanation.pptx
+?? "../Jetpack_Data_Transfer_Explained (1).pptx"
+?? ../Jetpack_Data_Transfer_Explained.pptx
+?? "../KLP Mishra ( PDFDrive )_compressed_compressed.pdf"
+?? ../KO008G1.csv
+?? "../MATHS FOR MACHINE LEARNING.pdf"
+?? "../MATHS PROBABILITY STATISTICS.pdf"
+?? ../MCP-PYTHON-FOLDER/
+?? "../Machine Learing Algorithm.pdf"
+?? "../Made Easy Aptitude and Reasoning GateExam.info .pdf"
+?? ../MainSer.class
+?? ../MainSer.java
+?? ../Microsoft.Services.Store.winmd
+?? "../NETWORK LAYER unit 5 revision notes.pdf"
+?? "../NEW-CV-OUTSTANDING2 (1).pdf"
+?? ../Navigating-the-Globe-Mastering-Regional-Business-Etiquette.pdf
+?? "../New Ai Health/"
+?? ../Omegle.apk
+?? ../Onboarding_Guide_Alignerr_Labelbox.pdf
+?? ../OpMiniStatementUX524-05-2026.pdf
+?? ../OpMiniStatementUX524-05-2026.xls
+?? ../OpTransactionHistoryLstNTxnUX524-05-2026.pdf
+?? ../Oracle_certified.pdf
+?? "../PAN CARD.jpg (1).jpg"
+?? "../PAN CARD.jpg.jpg"
+?? ../PP_202601312240350234_12319687.jpg
+?? "../PROFFESIONAL PHOTO.jpeg"
+?? "../PROFFESIONAL PHOTO.jpg"
+?? ../Participation_split_180.pdf
+?? "../Peripheral-Devices-Extending-the-Computer-Ecosystem (1).pdf"
+?? ../Peripheral-Devices-Extending-the-Computer-Ecosystem.pdf
+?? "../Practise Python/"
+?? ../Practise_git/
+?? ../Profile.pdf
+?? "../Project Langchain/"
+?? ../Prompt_builder.pdf
+?? "../Proof rtgs.eml"
+?? ../Python_ChapterWise_Notes.rar
+?? ../Python_Complete_Notes.pdf
+?? ../README.md
+?? "../ReUseX (1).pdf"
+?? ../ReUseX.docx
+?? ../ReUseX.pdf
+?? ../ReUseX.pptx
+?? "../Real-Time NLP Intelligence System/"
+?? "../Resume (1).pdf"
+?? "../Resume (3).docx"
+?? "../Resume (3).pdf"
+?? "../Resume (4).pdf"
+?? ../Resume.docx
+?? "../Resume1 (1).pdf"
+?? "../Resume1 (2).pdf"
+?? "../Resume1 (3).pdf"
+?? "../Resume1 (4).pdf"
+?? ../Resume1.pdf
+?? ../Resume1.zip
+?? "../ResumeFormat (1).doc"
+?? "../RptStudentfeeReceipt (14).pdf"
+?? "../SEM-4 SYLLABUS/"
+?? ../SEM-5/
+?? "../SIH - Annexure.docx"
+?? ../SIH_PS_2024.xlsx
+?? "../SOFT COMPUTING.pdf"
+?? ../SYLLABUS-6/
+?? ../ScoreReport.pdf
+?? "../Screenshot (5392).pdf"
+?? "../Screenshot (8768) (1).pdf"
+?? "../Screenshot (8768).pdf"
+?? "../Screenshot 2026-02-20 164957.jpg"
+?? "../Screenshot 2026-04-01 173551.pdf"
+?? ../Selection.pdf
+?? ../Sentiment-Analysis-Using-ML/
+?? ../Shortest_Path_Project_Report.pdf
+?? "../Sign Language Language/"
+?? ../Sign-Language-to-Text-Translator-Clean-main.zip
+?? ../Sign-Language-to-Text-Translator-Clean-main/
+?? ../Singular-Value-Decomposition-SVD-in-Machine-Learning.docx
+?? ../Singular-Value-Decomposition-SVD-in-Machine-Learning.pdf
+?? ../Skin-Cancer-Detecting-Moles-Early.docx
+?? ../Skin-Cancer-Detecting-Moles-Early.docx11.docx
+?? ../Skin-Cancer-Detecting-Moles-Early.docx11.pdf
+?? ../Skin-Cancer-Detecting-Moles-Early.pdf
+?? "../SlideGenius (1).pdf"
+?? ../SlideGenius.docx
+?? ../SlideGenius.pdf
+?? "../Snak Bar (1).pptx"
+?? "../Snak Bar (2).pptx"
+?? "../Snak Bar.pptx"
+?? "../Snapchat-1308241940 (2).jpg"
+?? ../Snapchat-1308241940.jpg
+?? "../Specialized_CV (1).pdf"
+?? "../Specialized_CV (2).pdf"
+?? "../Specialized_CV (3).pdf"
+?? ../Specialized_CV.pdf
+?? "../Striver Recursion Notes.pdf"
+?? "../Striver SDE Sheet.pdf"
+?? "../Student Guidelines_CBT 1.pdf"
+?? "../Subjective Question 306.pptx"
+?? "../Summarized_Account_Statement_12319687 (1).xls"
+?? "../Super Vised Learning.pdf"
+?? "../TGIS2GE GYBn1y_S0HrfeA==.htm"
+?? "../TRANSPORT LAYER unit 6 revision notes.pdf"
+?? "../Theory CSSE306 (1).pdf"
+?? "../Theory CSSE306.pdf"
+?? "../ToDoList_Professional_Blue (1).pptx"
+?? ../ToDoList_Professional_Blue.pptx
+?? "../Tutorial_Time & Work.pptx"
+?? "../UI screen images for presentation - Claude.html"
+?? "../UI screen images for presentation - Claude_files/"
+?? "../Unconfirmed 799851.crdownload"
+?? "../Unit 4 AI (1).pptx"
+?? "../Unit 4 AI (2).pptx"
+?? "../Unit 5 AI (1).pptx"
+?? "../Unit 5 AI.pptx"
+?? "../Upwork & Labelbox _ Frequently Asked Questions (2.6.25) (1).pdf"
+?? "../Upwork & Labelbox _ Frequently Asked Questions (2.6.25).pdf"
+?? "../Vishal .pdf"
+?? ../WIN_20230713_15_53_31_Pro.jpg
+?? "../WhatsApp Image 2023-10-01 at 2.54.34 PM (1).jpeg"
+?? "../WhatsApp Image 2023-10-01 at 2.54.34 PM.jpeg"
+?? "../WhatsApp Image 2023-10-01 at 3.01.56 PM.jpeg"
+?? "../WhatsApp Image 2023-10-01 at 6.03.57 PM.jpeg"
+?? "../WhatsApp Image 2023-10-01 at 7.18.48 PM (1).jpeg"
+?? "../WhatsApp Image 2023-10-01 at 7.18.48 PM (2).jpeg"
+?? "../WhatsApp Image 2023-10-01 at 7.18.48 PM.jpeg"
+?? "../WhatsApp Image 2023-10-01 at 7.25.27 PM.jpeg"
+?? "../WhatsApp Image 2024-04-14 at 10.37.32 AM.jpeg"
+?? "../WhatsApp Image 2024-04-14 at 10.37.34 AM.jpeg"
+?? "../WhatsApp Image 2024-04-18 at 2.13.35 PM (1).jpeg"
+?? "../WhatsApp Image 2024-04-18 at 2.13.35 PM.jpeg"
+?? "../WhatsApp Image 2024-07-18 at 2.00.09 PM (1).jpeg"
+?? "../WhatsApp Image 2024-07-18 at 2.00.09 PM (2).jpeg"
+?? "../WhatsApp Image 2024-07-18 at 2.00.09 PM.jpeg"
+?? "../WhatsApp Image 2024-07-18 at 2.00.10 PM (1).jpeg"
+?? "../WhatsApp Image 2024-07-18 at 2.00.10 PM.jpeg"
+?? "../WhatsApp Image 2024-07-22 at 3.32.11 PM (1).jpeg"
+?? "../WhatsApp Image 2024-07-22 at 3.32.11 PM.jpeg"
+?? "../WhatsApp Image 2024-07-22 at 3.32.11 PM.pdf"
+?? "../WhatsApp Image 2024-07-23 at 2.15.10 PM.jpeg"
+?? "../WhatsApp Image 2024-07-23 at 2.15.10 PM.pdf"
+?? "../WhatsApp Image 2024-07-23 at 2.15.11 PM.jpeg"
+?? "../WhatsApp Image 2024-07-23 at 2.15.12 PM (1).jpeg"
+?? "../WhatsApp Image 2024-07-23 at 2.15.12 PM (1).pdf"
+?? "../WhatsApp Image 2024-07-23 at 2.15.12 PM.jpeg"
+?? "../WhatsApp Image 2024-11-24 at 9.30.02 PM (1).jpeg"
+?? "../WhatsApp Image 2024-11-24 at 9.30.02 PM.jpeg"
+?? "../WhatsApp Image 2024-12-30 at 6.57.54 PM.jpeg"
+?? "../WhatsApp Image 2025-02-22 at 6.43.48 PM.jpeg"
+?? "../WhatsApp Image 2025-04-11 at 1.37.32 PM.jpeg"
+?? "../WhatsApp Image 2025-04-14 at 7.59.38 PM.jpeg"
+?? "../WhatsApp Image 2025-04-14 at 7.59.49 PM.jpeg"
+?? "../WhatsApp Video 2025-02-26 at 10.30.24 AM.mp4"
+?? git_status_output.txt
+?? xeno-campaign-copilot-backend/crm-service/__pycache__/
+?? xeno-campaign-copilot-backend/crm-service/app/api/__pycache__/ai.cpython-314.pyc
+?? xeno-campaign-copilot-backend/crm-service/app/api/__pycache__/analytics.cpython-314.pyc
+?? xeno-campaign-copilot-backend/crm-service/app/api/__pycache__/campaigns.cpython-314.pyc
+?? xeno-campaign-copilot-backend/crm-service/app/api/__pycache__/channel.cpython-314.pyc
+?? xeno-campaign-copilot-backend/crm-service/app/api/__pycache__/communication.cpython-314.pyc
+?? xeno-campaign-copilot-backend/crm-service/app/api/__pycache__/customers.cpython-314.pyc
+?? xeno-campaign-copilot-backend/crm-service/app/api/__pycache__/event.cpython-314.pyc
+?? xeno-campaign-copilot-backend/crm-service/app/api/__pycache__/orders.cpython-314.pyc
+?? xeno-campaign-copilot-backend/crm-service/app/api/channel.py
+?? xeno-campaign-copilot-backend/crm-service/app/api/communication.py
+?? xeno-campaign-copilot-backend/crm-service/app/api/event.py
+?? xeno-campaign-copilot-backend/crm-service/app/schemas/__pycache__/ai.cpython-314.pyc
+?? xeno-campaign-copilot-backend/crm-service/app/schemas/__pycache__/campaign.cpython-314.pyc
+?? xeno-campaign-copilot-backend/crm-service/app/schemas/__pycache__/channel.cpython-314.pyc
+?? xeno-campaign-copilot-backend/crm-service/app/schemas/__pycache__/communication.cpython-314.pyc
+?? xeno-campaign-copilot-backend/crm-service/app/schemas/__pycache__/customer.cpython-314.pyc
+?? xeno-campaign-copilot-backend/crm-service/app/schemas/__pycache__/event.cpython-314.pyc
+?? xeno-campaign-copilot-backend/crm-service/app/schemas/__pycache__/order.cpython-314.pyc
+?? xeno-campaign-copilot-backend/crm-service/app/schemas/ai.py
+?? xeno-campaign-copilot-backend/crm-service/app/schemas/campaign.py
+?? xeno-campaign-copilot-backend/crm-service/app/schemas/channel.py
+?? xeno-campaign-copilot-backend/crm-service/app/schemas/communication.py
+?? xeno-campaign-copilot-backend/crm-service/app/schemas/customer.py
+?? xeno-campaign-copilot-backend/crm-service/app/schemas/event.py
+?? xeno-campaign-copilot-backend/crm-service/app/schemas/order.py
+?? xeno-campaign-copilot-backend/crm-service/app/schemas/schemas.py
+?? xeno-campaign-copilot-backend/crm-service/app/services/__pycache__/ai_service.cpython-314.pyc
+?? xeno-campaign-copilot-backend/crm-service/app/services/__pycache__/segmentation_service.cpython-314.pyc
+?? xeno-campaign-copilot-backend/crm-service/app/services/segmentation_service.py
+?? xeno-campaign-copilot-backend/crm-service/test_groq.py
+?? xeno-campaign-copilot-frontend/
+?? ../YNJZBcvUTrBGH3zhzDmYow==.htm
+?? ../YOLO11-AI-Blood-Cell-Detection-main.zip
+?? ../YOLO11-AI-Blood-Cell-Detection-main/
+?? ../aa.pdf
+?? ../adhar.jpeg
+?? ../ai-doctor-deploy.zip
+?? ../ai-doctor-netlify-folder.zip
+?? ../ai-doctor-netlify-folder/
+?? "../ai_cv (1).pdf"
+?? "../ai_cv (2) (1) (1).pdf"
+?? "../ai_cv (2) (1).docx"
+?? "../ai_cv (2) (1).pdf"
+?? "../ai_cv (2) (2).pdf"
+?? "../ai_cv (2).docx"
+?? "../ai_cv (2).pdf"
+?? ../ai_cv.pdf
+?? "../aplicant photo.pdf"
+?? "../app (1).py"
+?? "../app (2).py"
+?? "../app (3).py"
+?? "../app (4).py"
+?? "../app (7).py"
+?? ../app.py
+?? ../archive.zip
+?? ../archive/
+?? "../ashwani JAVA/"
+?? "../blood_report (2).pdf"
+?? ../bonafied.aspx
+?? ../border.pdf
+?? "../certificate_20251562681804 (1).pdf"
+?? "../certificate_20251562681804 (10).pdf"
+?? "../certificate_20251562681804 (11).pdf"
+?? "../certificate_20251562681804 (12).pdf"
+?? "../certificate_20251562681804 (13).pdf"
+?? "../certificate_20251562681804 (6).pdf"
+?? "../certificate_20251562681804 (7).pdf"
+?? "../certificate_20251562681804 (9).pdf"
+?? ../certificate_20251562681804.pdf
+?? ../chatgpt-certificate.pdf
+?? ../cloud-key.pem
+?? ../cloud/
+?? "../cmekzhbco14qu07xea8fc4y6z_95f57df3-5518-9aeb-d183-b55a39b4665e-Eval_Labeling_Instructions_Model_Response_Evaluation (1).pdf"
+?? ../cmekzhbco14qu07xea8fc4y6z_95f57df3-5518-9aeb-d183-b55a39b4665e-Eval_Labeling_Instructions_Model_Response_Evaluation.pdf
+?? ../cmlCsqE24_l4io9GUHjNFw==.htm
+?? ../completed_w8ben.pdf
+?? ../contracts.csv
+?? ../dataset_for_credit_score_16d53886-8430-48a6-84f0-94c9aeabf6c9.csv
+?? ../deadlock.png
+?? ../desktop.ini
+?? ../diagram-export-9-15-2025-11_19_28-PM.png
+?? "../download (1).png"
+?? "../download (2).png"
+?? ../download.png
+?? ../draw/
+?? ../eCertificate.jpg.pdf
+?? ../eCertificate.pdf
+?? "../early-career-growth-transcript .pdf"
+?? ../efs-key.pem
+?? ../fee.docx
+?? ../fee.pdf
+?? "../files (1).zip"
+?? "../files (1)/"
+?? ../files.zip
+?? "../frmCourseSyllabusIPDownload (1).pdf"
+?? "../frmCourseSyllabusIPDownload (10).pdf"
+?? "../frmCourseSyllabusIPDownload (11).pdf"
+?? "../frmCourseSyllabusIPDownload (12).pdf"
+?? "../frmCourseSyllabusIPDownload (13).pdf"
+?? "../frmCourseSyllabusIPDownload (2).pdf"
+?? "../frmCourseSyllabusIPDownload (3).pdf"
+?? "../frmCourseSyllabusIPDownload (4).pdf"
+?? "../frmCourseSyllabusIPDownload (5).pdf"
+?? "../frmCourseSyllabusIPDownload (6).pdf"
+?? "../frmCourseSyllabusIPDownload (7).pdf"
+?? "../frmCourseSyllabusIPDownload (8).pdf"
+?? "../frmCourseSyllabusIPDownload (9).pdf"
+?? ../frmCourseSyllabusIPDownload.pdf
+?? "../frmExternalCertificates (4) (1).aspx"
+?? "../frmExternalCertificates (4)b bonAFIED (2).aspx"
+?? "../frmExternalCertificates (4)b bonAFIED (3).aspx"
+?? "../frmExternalCertificates (4)b bonAFIED (9).aspx"
+?? "../frmExternalCertificates (5).aspx"
+?? "../frmExternalCertificates (6).aspx"
+?? "../frmExternalCertificates (7).aspx"
+?? ../frmExternalCertificates.aspx
+?? "../hari summer report.docx"
+?? "../hari summer report.pdf"
+?? ../i8iBFxyh7NuonMQSxrLfVX.pdf
+?? "../isro training.pdf"
+?? ../key.pem
+?? ../l9E5xiFyxpBix9plSkYEoA==.htm
+?? ../linkedin-resume-generator/
+?? "../main (24).cpp"
+?? "../main (25).cpp"
+?? "../main (26).cpp"
+?? ../manufacturing_optimizer/
+?? ../marksheet.pdf
+?? ../marksheet_merged.pdf
+?? ../mentalss.pdf
+?? ../mingw-get-setup.exe
+?? ../mingw-w64-install.exe
+?? "../os paper (1) (1).pdf"
+?? "../os paper.pdf"
+?? ../papa.pdf
+?? "../postgresql-18.4-2-windows-x64 (1).exe"
+?? ../postgresql-18.4-2-windows-x64.exe
+?? ../profile-photo.png
+?? ../project.pdf
+?? "../proof of admission .pdf"
+?? "../python-3.11.4-amd64 (2).exe"
+?? "../python-3.11.4-amd64 (3).exe"
+?? "../python-3.11.4-amd64 (4).exe"
+?? "../python-3.13.2-amd64 (1).exe"
+?? ../qBbGGGj9dboppAQeIBgsgg==.htm
+?? "../requirements (1).txt"
+?? "../requirements (2).txt"
+?? ../requirements.txt
+?? ../resume/
+?? "../revision notes unit 4.pdf"
+?? "../rptTimeTableStudent (1).pdf"
+?? ../rptTimeTableStudent.pdf
+?? ../rptTimeTableStudent.pptx
+?? "../self attention.txt"
+?? ../softcomputing.docx
+?? ../softcomputing.pdf
+?? ../song-cohort-projec/
+?? ../song.pdf
+?? ../song_recomendation.pdf
+?? ../sonika-agarwal-P_G5rrqogok-unsplash.jpg
+?? ../sqlite/
+?? ../svd.docx
+?? ../svd.pdf
+?? ../tf_idf.pdf
+?? ../tf_idf2.docx
+?? ../tf_idf2.pdf
+?? ../tf_idf3.docx
+?? ../tf_idf3.pdf
+?? ../theams.pptx
+?? ../tmp868zh3qo.pdf
+?? ../transcript.aspx
+?? ../transformers-4.48.3-py3-none-any.whl
+?? ../transformers-4.48.3.tar.gz
+?? "../unit 1 engineering softskills (1).docx"
+?? "../unit 1 engineering softskills (2).docx"
+?? "../unit 1 engineering softskills (3).docx"
+?? "../unit 5_1.pptx"
+?? ../unnamed.jpg
+?? ../video_summarizer_agent-main.zip
+?? ../wkhtmltopdf-0.12.6-installer_XQ-V1B1.exe
+?? ../wkhtmltox-0.12.6-1.msvc2015-win64.exe
+?? "../zerolectures 318.pptx"
+?? "../~$ Techathon 5_0 _ Problem Statements.docx"
+?? ../~$-OUTSTANDING2.docx
+?? "../~$012643656_29_2026_UL CA2 Problem Statements - TK.docx"
+?? "../~$14801195_29477_24_2024_CA4 PEL121 K23AF (1).doc"
+?? ../~$3pel121.doc
+?? ../~$690b5a848b44b_safespace_1_2.pptx
+?? "../~$78238190_29477_10_2024_CA3 PEL121 18A.doc"
+?? "../~$E121 CA4 Roll no 5.docx"
+?? "../~$L132-134-136 Exam Instructions18_11_2024_11_08_12_298388379.docx"
+?? ../~$ReUseX.docx
+?? ../~$SIH_PS_2024.xlsx
+?? "../~$SafeSpace (1) (2).pptx"
+?? "../~$T395-Report (1).docx"
+?? "../~$Unit 4 AI (2).pptx"
+?? "../~$Unit 5 AI (1).pptx"
+?? "../~$] ARTIFICIAL INTELLIGENT Patient skin Cancer detection.docx"
+?? "../~$a3 (2).docx"
+?? "../~$ca1 ai.docx"
+?? ../~$ecology_1.pptx
+?? ../~$ecology_2.pptx
+?? "../~$ee (3) (3).docx"
+?? ../~$f_idf3.docx
+?? "../~$hwani's_Resume4 (1).docx"
+?? ../~$in-Cancer-Detecting-Moles-Early.docx11.docx
+?? "../~$irish_Kumar_Software_Engineer new 1 2.docx"
+?? "../~$ivanshu gangwar 12313984 K23AF.docx"
+?? ../~$klewriter.html
+?? "../~$lveXL Question Paper.docx"
+?? "../~$mple CA1 PEL121 (3).doc"
+?? "../~$nal_report_ngo_piyush shakya[1].docx"
+?? "../~$neral CV sample.docx"
+?? ../~$nexure1Sample.docx
+?? "../~$plication MCQ.docx"
+?? ../~$rtualIDCard1_12319687.docx
+?? ../~$sumeExample.doc
+?? ../~$sumeFormat.doc
+?? "../~$tral_ai (4).docx"
+?? "../~$tral_ai (5).docx"
+?? "../~$velopment of Expert System MCQ (1).docx"
+?? "../~$velopment of Expert System MCQ.docx"
+?? "../~$y-Factors-Shaping-the-Indian-Job-Market (1) (1).docx"
+?? ../../Favorites/
+?? ../../Genetic.docx
+?? "../../IIT ROPAR.docx"
+?? ../../IdeaProjects/
+?? ../../IntelGraphicsProfiles/
+?? ../../Links/
+?? ../../Music/
+?? ../../NTUSER.DAT
+?? ../../NTUSER.DAT{9f6e62f5-1f9e-11ee-b43c-8644c4f8f211}.TM.blf
+?? ../../NTUSER.DAT{9f6e62f5-1f9e-11ee-b43c-8644c4f8f211}.TMContainer00000000000000000001.regtrans-ms
+?? ../../NTUSER.DAT{9f6e62f5-1f9e-11ee-b43c-8644c4f8f211}.TMContainer00000000000000000002.regtrans-ms
+?? "../../New folder/"
+?? ../../OneDrive/
+?? ../../Pictures/
+?? "../../Saved Games/"
+?? ../../Searches/
+?? ../../Solving-Multi-Objective-Optimization-Problems-with-Genetic-Algorithms.docx
+?? ../../Solving-Multi-Objective-Optimization-Problems-with-Genetic-Algorithms.pdf
+?? ../../Untitled.ipynb
+?? ../../Videos/
+?? "../../WPS Cloud Files/"
+?? ../../WPSDrive/
+?? ../../battery-report.html
+?? ../../condacheck.py
+?? ../../edb_psqlodbc.exe
+?? ../../java_error_in_studio_10828.log
+?? ../../java_error_in_studio_13196.log
+?? ../../java_error_in_studio_16408.log
+?? ../../java_error_in_studio_17376.log
+?? ../../java_error_in_studio_18544.log
+?? ../../java_error_in_studio_20684.log
+?? ../../java_error_in_studio_2768.log
+?? ../../java_error_in_studio_3688.log
+?? ../../metral.docx
+?? "../../metral_ai (7).docx"
+?? "../../metral_ai_patent (7).pdf"
+?? ../../metral_ai_patent7.docx
+?? ../../ntuser.dat.LOG1
+?? ../../ntuser.dat.LOG2
+?? ../../ntuser.ini
+?? ../../package-lock.json
+?? ../../package.json
+?? ../../postgresql_18.exe
+?? ../../project_name/
+?? ../../python/
+?? ../../runs/
+?? ../../softcomputing.docx
+?? ../../~$enetic.docx
+?? ../../~$ftcomputing.docx
+origin	https://github.com/ASHWANI9086/FaceRecognition-Attendance.git (fetch)
+origin	https://github.com/ASHWANI9086/FaceRecognition-Attendance.git (push)
